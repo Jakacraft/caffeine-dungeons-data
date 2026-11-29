@@ -35,5 +35,5 @@
   { "name": "Poison Antidote", "cooldown": 45, "color": "#55FFFF" },
   { "name": "Rime Renewal", "cooldown": 30, "color": "#55FFFF" },
   { "name": "Herbal Poultice", "cooldown": 40, "color": "#55FFFF" },
-  { "name": "Overgrowth", "cooldown": 40, "color": "#55FFFF" },
+  { "name": "Overgrowth", "cooldown": 40, "color": "#55FFFF" }
 ]
